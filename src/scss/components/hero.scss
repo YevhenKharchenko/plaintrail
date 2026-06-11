@@ -1,0 +1,143 @@
+.hero-section {
+  @include media(desktop) {
+  }
+}
+
+.hero-bg-wrapper {
+  padding-top: 473px;
+  padding-bottom: 24px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  background-image: url(../img/hero/hero-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+
+  @include media(desktop) {
+    padding-top: 196px;
+    padding-bottom: 32px;
+    max-width: 1440px;
+    background-image: url(../img/hero/hero-bg-desk.jpg);
+  }
+}
+
+.hero-container {
+  @include media(desktop) {
+  }
+}
+
+.hero-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.hero-top-wrapper {
+  margin-bottom: 32px;
+
+  @include media(desktop) {
+    max-width: 540px;
+    margin-bottom: 266px;
+  }
+}
+
+.hero-main-title {
+  font-family: 'Playfair Display', sans-serif;
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 1.04;
+  text-transform: uppercase;
+  color: #e8c37f;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+    font-size: 92px;
+  }
+}
+
+.hero-top-text {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.36;
+  color: #faf9f6;
+
+  @include media(desktop) {
+    font-size: 16px;
+  }
+}
+
+.hero-bottom-wrapper {
+  padding-left: 15px;
+
+  @include media(desktop) {
+    padding-left: 0;
+    width: 100%;
+    max-width: 328px;
+    margin-left: auto;
+  }
+}
+
+.hero-img-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.hero-img {
+  min-width: 142px;
+
+  @include media(desktop) {
+  }
+}
+
+.hero-img-text-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.hero-img-top-text {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: #f4f0ff;
+
+  @include media(desktop) {
+  }
+}
+
+.hero-img-bottom-text {
+  font-family: 'Open Sans', sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.44;
+  color: #ebebeb;
+
+  @include media(desktop) {
+  }
+}
+
+.hero-bottom-text {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.36;
+  color: #faf9f6;
+
+  @include media(desktop) {
+  }
+}
+
+.hero-text-span {
+  color: rgba(250, 249, 246, 0.7);
+
+  @include media(desktop) {
+  }
+}
