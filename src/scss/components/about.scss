@@ -1,21 +1,23 @@
 .about-section {
-  background: #ebe9dc;
-
   @include media(desktop) {
   }
 }
 
 .about-bg-wrapper {
-  padding-top: 64px;
-  padding-bottom: 40px;
+  padding-top: 48px;
+  padding-bottom: 48px;
   margin-left: auto;
   margin-right: auto;
   max-width: 375px;
 
   @include media(desktop) {
-    padding-top: 104px;
-    padding-bottom: 72px;
+    padding-top: 120px;
+    padding-bottom: 120px;
     max-width: 1440px;
+    background-image: url(../img/about/about-bg-desk.png);
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    background-size: auto;
   }
 }
 
@@ -25,62 +27,49 @@
 }
 
 .about-content-wrapper {
-  @include media(desktop) {
-  }
-}
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 
-.about-title {
   @include media(desktop) {
+    flex-direction: row-reverse;
+    justify-content: start;
+    align-items: center;
+    gap: 72px;
   }
 }
 
 .about-text-wrapper {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  margin-bottom: 24px;
+  @include media(desktop) {
+    max-width: 526px;
+  }
+}
+
+.about-title {
+  margin-bottom: 12px;
 
   @include media(desktop) {
-    flex-direction: row;
-    justify-content: space-between;
-    margin-bottom: 64px;
+    text-align: left;
   }
 }
 
 .about-text {
-  font-family: 'Open Sans', sans-serif;
+  font-family: 'Lora', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.36;
-  color: #454545;
+  line-height: 1.5;
+  color: #f6f6ff;
 
   @include media(desktop) {
-    font-size: 18px;
-    max-width: 632px;
   }
 }
 
 .about-img {
   margin-left: auto;
   margin-right: auto;
-  margin-bottom: 16px;
 
   @include media(desktop) {
-  }
-}
-
-.about-bottom-text {
-  font-family: 'Open Sans', sans-serif;
-  font-style: italic;
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 1.44;
-  text-align: right;
-  color: #454545;
-
-  @include media(desktop) {
-    font-size: 16px;
-    max-width: 489px;
-    margin-left: auto;
+    min-width: 636px;
+    margin: 0;
   }
 }
