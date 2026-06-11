@@ -1,7 +1,7 @@
 .footer {
-  background: #371806;
-  padding-top: 60px;
-  padding-bottom: 60px;
+  background: #1b0301;
+  padding-top: 48px;
+  padding-bottom: 24px;
 
   @include media(desktop) {
   }
@@ -9,15 +9,58 @@
 
 .footer-container {
   @include media(desktop) {
-    padding: 0 88px;
+  }
+}
+
+.footer-top-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  margin-bottom: 48px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 72px;
+  }
+}
+
+.footer-links-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  @include media(desktop) {
+    align-items: start;
+  }
+}
+
+.footer-logo-link {
+  @include media(desktop) {
+  }
+}
+
+.footer-logo-img {
+  @include media(desktop) {
+  }
+}
+
+.footer-email-link {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.25;
+  text-align: center;
+  color: #f6f6ff;
+
+  @include media(desktop) {
   }
 }
 
 .footer-nav {
-  margin-bottom: 32px;
-
   @include media(desktop) {
-    margin-bottom: 60px;
   }
 }
 
@@ -25,26 +68,23 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 8px;
 
   @include media(desktop) {
-    flex-direction: row;
-    justify-content: end;
-    gap: 60px;
+    align-items: end;
+    gap: 12px;
   }
 }
 
 .footer-link {
-  font-family: 'Open Sans', sans-serif;
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 1.36;
-  text-align: center;
-  color: #e8c37f;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #f6f6ff;
   transition: color 0.3s ease-in-out;
 
   @include media(desktop) {
-    font-size: 20px;
   }
 
   &:hover,
@@ -53,14 +93,13 @@
 }
 
 .footer-text {
-  font-family: 'Open Sans', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.36;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.14286;
   text-align: center;
-  color: #faf9f6;
+  color: #f6f6ff;
 
   @include media(desktop) {
-    font-size: 18px;
   }
 }
